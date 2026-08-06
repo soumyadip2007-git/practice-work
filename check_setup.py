@@ -1,8 +1,8 @@
 import pandas as pd
 data = {
-    "Name" : ["Soumyadip","Sonu","Sona"],
-    "Age"  : [19,18,17],
-    "Address" : ["Hadipur","Berachampa","Kalitala"]
+    "Name" : ["Soumyadip","Sonu"],
+    "Age"  : [19,18],
+    "Address" : ["Hadipur","Berachampa"]
 }
 df = pd.DataFrame(data)
 df.index = df.index+1
